@@ -1,1 +1,8 @@
 backend/models/
+backend/models/
+backend/chroma-cache/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
